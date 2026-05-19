@@ -105,7 +105,13 @@ setup_kwargs = {
         "Programming Language :: Python :: 3.13",
         "Programming Language :: Python :: 3.14",
     ],
-    "entry_points": {"console_scripts": ["sanic = sanic.__main__:main"]},
+    "entry_points": {
+        "console_scripts": [
+            "sanic = sanic.__main__:main",
+            "sanic-jobs = sanic.jobs.status:main",
+            "sanic-jobs-worker = sanic.jobs.worker:main",
+        ]
+    },
 }
 
 env_dependency = (
